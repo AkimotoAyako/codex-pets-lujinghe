@@ -1,6 +1,6 @@
 # 陆景和 Codex 桌宠
 
-这是一个适用于 Codex Desktop 的自定义桌宠包，名称为“陆景和”。
+这是一个适用于 Codex Desktop 的陆景和桌宠包。
 
 ## 文件说明
 
